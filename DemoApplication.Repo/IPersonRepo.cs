@@ -9,6 +9,10 @@ namespace DemoApplication.Repo
 {
     public interface IPersonRepo
     {
-        PersonDomain SavePerson(PersonDomain person);
+        PersonDomain AddPerson(PersonDomain person);
+        IEnumerable<PersonDomain> GetAllPersons();
+        PersonDomain GetPersonById(int personId);
+        PersonDomain UpdatePerson(PersonDomain person);
+        void DeletePerson(int personId);
     }
 }

@@ -10,5 +10,9 @@ namespace DemoApplication.DomainService
     public interface IPersonDomainService
     {
         PersonDomain AddPerson(PersonDomain person);
+        IEnumerable<PersonDomain> GetAllPersons();
+        PersonDomain GetPersonById(int personId);
+        PersonDomain UpdatePerson(PersonDomain person);
+        void DeletePerson(int personId);
     }
 }
